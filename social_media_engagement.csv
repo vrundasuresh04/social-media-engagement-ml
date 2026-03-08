@@ -1,0 +1,83 @@
+Timestamp,Age,  Gender  ,  Occupation / Status  ,  Which social media platform do you use the most?  ,  How many hours do you spend on social media daily?  ,  How often do you post on social media?  ,  Average number of likes you receive per post  ,  Average number of comments you receive  ,  Type of content you usually post  ,  What time do you mostly use social media?  ,  Do you interact with posts (like/comment/share)?  ,  How many followers do you have?  ,  Do you use social media for?  ,  Do hashtags increase engagement?  ,  Do you watch reels/short videos daily?  ,  Which content gets more engagement for you?  ,  Do you follow influencers?  ,  Do you share posts with friends?  ,  Do you think social media affects your productivity?  
+3/7/2026 13:07:30,22,Female,Student,YouTube,1-2 hours,Daily,50-100,0-5,"Travel, Reels/Short videos, Food",Evening,Sometimes,100-500,Entertainment,Yes,Yes,Reels,Yes,Rarely,No
+3/7/2026 13:11:01,21,Female,Student,Instagram,2-4 hours,Daily,50-100,10-20,Others,Evening,Rarely,100-500,Entertainment,Not sure,Yes,Reels,Yes,Often,No
+3/7/2026 13:15:43,21,Male,Student,Instagram,2-4 hours,Rarely,50-100,5-10,"Selfies, Reels/Short videos",Evening,Sometimes,500-1000,Entertainment,Yes,Yes,Reels,Yes,Rarely,No
+3/7/2026 13:17:38,23,Male,Working professional,Snapchat,4-6 hours,Daily,50-100,10-20,Others,Night,Rarely,500-1000,Entertainment,Not sure,Yes,Reels,No,Sometimes,Yes
+3/7/2026 13:19:53,23,Male,Working professional,WhatsApp,4-6 hours,Rarely,50-100,5-10,"Travel, Memes",Evening,Very often,100-500,Entertainment,Yes,Yes,Reels,No,Often,No
+3/7/2026 13:20:31,43,Female,others,WhatsApp,1-2 hours,Daily,0-10,5-10,Others,Afternoon,Sometimes,100-500,Communication,No,No,Videos,Yes,Rarely,No
+3/7/2026 13:21:36,23,Male,Working professional,Instagram,2-4 hours,Rarely,50-100,0-5,Selfies,Night,Very often,100-500,Entertainment,Not sure,Yes,Videos,No,Often,Yes
+3/7/2026 13:23:02,26,Male,Working professional,Instagram,More than 6 hours,Daily,0-10,0-5,Selfies,Morning,Sometimes,100-500,Entertainment,Yes,Yes,Photos,No,Sometimes,Maybe
+3/7/2026 13:25:11,22,Male,Working professional,Instagram,1-2 hours,Never,50-100,5-10,Others,Night,Very often,100-500,Entertainment,Not sure,Yes,Reels,Yes,Sometimes,Maybe
+3/7/2026 13:26:32,21,Female,Student,Instagram,2-4 hours,Once a week,50-100,0-5,"Selfies, Travel, Reels/Short videos",Night,Sometimes,More than 1000,Entertainment,Yes,Yes,Reels,Yes,Often,Maybe
+3/7/2026 13:27:00,20,Female,Student,Instagram,2-4 hours,Rarely,More than 500,5-10,"Selfies, Travel",Night,Sometimes,100-500,Entertainment,Yes,Yes,Reels,Yes,Sometimes,Yes
+3/7/2026 13:27:29,21,Male,Self-employes,Instagram,4-6 hours,Rarely,More than 500,0-5,Reels/Short videos,Night,Very often,More than 1000,Entertainment,Yes,Yes,Reels,No,Sometimes,No
+3/7/2026 13:28:48,32,Female,Working professional,WhatsApp,4-6 hours,Few times a week,50-100,0-5,"Selfies, Travel, Reels/Short videos, Others",Night,Sometimes,500-1000,Entertainment,Not sure,Yes,Videos,Yes,Sometimes,Yes
+3/7/2026 13:29:10,23,Male,Working professional,Instagram,Less than 1 hour,Once a week,More than 500,0-5,Reels/Short videos,Morning,Sometimes,100-500,Business,Yes,Yes,Reels,Yes,Sometimes,Yes
+3/7/2026 13:29:37,22,Male,Self-employes,Instagram,2-4 hours,Rarely,More than 500,0-5,Reels/Short videos,Evening,Very often,100-500,Entertainment,Yes,Yes,Reels,Yes,Often,No
+3/7/2026 13:29:42,22,Male,Student,Instagram,Less than 1 hour,Daily,0-10,0-5,"Educational, Reels/Short videos",Evening,Sometimes,100-500,Entertainment,No,Yes,Reels,Yes,Often,Maybe
+3/7/2026 13:30:17,21,Male,Student,Instagram,2-4 hours,Daily,More than 500,More than 20,Reels/Short videos,Morning,Very often,More than 1000,Entertainment,Yes,Yes,Reels,Yes,Rarely,Maybe
+3/7/2026 13:31:41,22,Male,Student,Instagram,Less than 1 hour,Rarely,50-100,5-10,"Selfies, Reels/Short videos",Night,Rarely,500-1000,Education,Not sure,Yes,Reels,No,Rarely,Maybe
+3/7/2026 13:31:51,22,Female,Working professional,YouTube,4-6 hours,Rarely,50-100,More than 20,Selfies,Night,Sometimes,500-1000,Entertainment,Yes,Yes,Reels,No,Sometimes,Yes
+3/7/2026 13:32:03,22,Male,Student,Instagram,1-2 hours,Rarely,50-100,0-5,"Selfies, Reels/Short videos",Afternoon,Rarely,Less than 100,Entertainment,No,Yes,Reels,Yes,Often,No
+3/7/2026 13:33:13,21,Male,Student,WhatsApp,2-4 hours,Rarely,0-10,0-5,Others,Night,Sometimes,100-500,Entertainment,Yes,Yes,Videos,Yes,Often,Yes
+3/7/2026 13:33:40,21,Female,Student,Instagram,1-2 hours,Rarely,50-100,More than 20,Others,Evening,Sometimes,100-500,Entertainment,Yes,Yes,Reels,Yes,Often,Maybe
+3/7/2026 13:37:46,22,Male,Student,Instagram,2-4 hours,Daily,50-100,5-10,"Travel, Educational, Food, Others",Evening,Sometimes,500-1000,Entertainment,Not sure,Yes,Reels,Yes,Often,Yes
+3/7/2026 13:38:52,21,Female,Working professional,YouTube,2-4 hours,Never,50-100,10-20,Food,Evening,Sometimes,500-1000,News,No,No,Reels,No,Rarely,No
+3/7/2026 13:39:43,24,Female,Working professional,Instagram,1-2 hours,Rarely,0-10,0-5,Travel,Night,Sometimes,Less than 100,Entertainment,Not sure,Yes,Reels,No,Sometimes,Maybe
+3/7/2026 13:40:44,22,Female,Student,Instagram,More than 6 hours,Rarely,More than 500,5-10,"Travel, Food",Night,Rarely,500-1000,Entertainment,Not sure,Yes,Photos,Yes,Often,Yes
+3/7/2026 13:41:09,20,Male,Student,Instagram,2-4 hours,Rarely,10-50,5-10,Reels/Short videos,Evening,Sometimes,500-1000,Entertainment,Yes,Yes,Reels,No,Sometimes,Maybe
+3/7/2026 13:42:05,21,Female,Student,Instagram,1-2 hours,Never,0-10,0-5,Others,Night,Sometimes,100-500,Education,Yes,No,Videos,Yes,Often,Maybe
+3/7/2026 13:42:11,20,Male,Student,Instagram,4-6 hours,Daily,0-10,0-5,Selfies,Night,Very often,500-1000,Entertainment,Yes,Yes,Reels,Yes,Often,Yes
+3/7/2026 13:42:18,21,Male,Student,WhatsApp,1-2 hours,Never,0-10,0-5,Memes,Evening,Rarely,Less than 100,Education,Not sure,Yes,Stories,Yes,Sometimes,Yes
+3/7/2026 13:46:35,23,Female,Working professional,Instagram,1-2 hours,Never,More than 500,0-5,Travel,Night,Sometimes,100-500,Entertainment,Not sure,Yes,Reels,No,Rarely,Maybe
+3/7/2026 13:48:10,27,Female,Working professional,Instagram,2-4 hours,Daily,10-50,5-10,Others,Night,Sometimes,Less than 100,Entertainment,Not sure,Yes,Reels,No,Sometimes,No
+3/7/2026 13:49:20,24,Female,Working professional,YouTube,4-6 hours,Rarely,50-100,10-20,Travel,Night,Rarely,100-500,Entertainment,Not sure,Yes,Stories,No,Sometimes,Yes
+3/7/2026 13:49:23,21,Male,Working professional,YouTube,1-2 hours,Rarely,50-100,0-5,"Travel, Food",Night,Rarely,100-500,Business,Yes,Yes,Reels,Yes,Often,Maybe
+3/7/2026 13:52:31,41,Female,Working professional,WhatsApp,1-2 hours,Daily,0-10,0-5,"Travel, Reels/Short videos",Night,Sometimes,Less than 100,Entertainment,Not sure,Yes,Stories,No,Sometimes,Maybe
+3/7/2026 13:54:19,21,Male,Student,WhatsApp,More than 6 hours,Never,Not applicable,Not applicable,Travel,Evening,Rarely,100-500,Education,Not sure,No,Reels,No,Rarely,Maybe
+3/7/2026 13:57:06,20,Female,Student,WhatsApp,1-2 hours,Rarely,50-100,0-5,"Selfies, Travel, Memes",Night,Rarely,100-500,Entertainment,Not sure,No,Videos,Yes,Sometimes,Maybe
+3/7/2026 13:58:22,21,Male,Working professional,Instagram,2-4 hours,Rarely,50-100,5-10,Selfies,Night,Rarely,500-1000,Entertainment,Not sure,Yes,Videos,Yes,Sometimes,No
+3/7/2026 13:58:46,22,Male,Working professional,Instagram,2-4 hours,Few times a week,50-100,0-5,"Travel, Reels/Short videos",Evening,Sometimes,More than 1000,Entertainment,Yes,Yes,Reels,Yes,Often,Yes
+3/7/2026 14:04:38,23,Male,Working professional,Instagram,1-2 hours,Daily,50-100,5-10,"Travel, Reels/Short videos",Evening,Sometimes,500-1000,Entertainment,Yes,Yes,Reels,Yes,Often,Yes
+3/7/2026 14:07:22,21,Female,Student,Instagram,2-4 hours,Rarely,50-100,More than 20,Travel,Night,Sometimes,100-500,Entertainment,Yes,Yes,Reels,Yes,Often,No
+3/7/2026 14:07:41,43,Female,others,WhatsApp,1-2 hours,Daily,0-10,5-10,Reels/Short videos,Night,Sometimes,100-500,Communication,No,No,Videos,No,Sometimes,No
+3/7/2026 14:09:27,18,Male,Student,Instagram,1-2 hours,Rarely,Not applicable,Not applicable,Not Applicable,Night,Sometimes,Less than 100,Entertainment,No,Yes,Reels,Yes,Rarely,Yes
+3/7/2026 14:11:42,22,Female,Student,YouTube,2-4 hours,Rarely,0-10,Not applicable,"Selfies, Travel",Evening,Rarely,Less than 100,Entertainment,Not sure,Yes,Reels,No,Rarely,Maybe
+3/7/2026 14:13:06,22,Male,Student,Instagram,2-4 hours,Rarely,More than 500,10-20,"Travel, Reels/Short videos",Night,Sometimes,500-1000,Entertainment,Yes,Yes,Reels,Yes,Sometimes,Yes
+3/7/2026 14:14:11,21,Male,Student,Instagram,4-6 hours,Never,Not applicable,Not applicable,Not Applicable,Night,Never,100-500,Entertainment,Not sure,Yes,Reels,No,Sometimes,Yes
+3/7/2026 14:21:15,22,Female,Student,Instagram,1-2 hours,Rarely,Not applicable,0-5,"Selfies, Travel",Night,Sometimes,500-1000,Entertainment,Not sure,Yes,Stories,Yes,Sometimes,Maybe
+3/7/2026 14:21:43,21,Male,Working professional,Twitter,1-2 hours,Rarely,50-100,10-20,Not Applicable,Evening,Never,100-500,Education,Yes,Yes,Videos,Yes,Often,Yes
+3/7/2026 14:23:30,21,Female,Student,Instagram,2-4 hours,Never,0-10,0-5,Travel,Evening,Sometimes,100-500,Entertainment,Not sure,Yes,Videos,Yes,Sometimes,Yes
+3/7/2026 14:23:45,23,Female,Student,YouTube,2-4 hours,Rarely,50-100,5-10,Not Applicable,Night,Very often,Less than 100,Entertainment,Yes,Yes,Reels,No,Sometimes,Yes
+3/7/2026 14:24:10,31,Female,Working professional,WhatsApp,2-4 hours,Rarely,50-100,10-20,Not Applicable,Evening,Very often,Less than 100,Entertainment,Yes,Yes,Reels,No,Often,No
+3/7/2026 14:26:24,28,Female,Working professional,Instagram,2-4 hours,Few times a week,0-10,Not applicable,Reels/Short videos,Evening,Sometimes,100-500,Entertainment,Yes,Yes,Reels,Yes,Sometimes,Yes
+3/7/2026 14:27:34,24,Male,Student,Instagram,4-6 hours,Rarely,Not applicable,Not applicable,"Memes, Reels/Short videos, Not Applicable",Evening,Never,100-500,Entertainment,Not sure,Yes,Reels,Yes,Often,Yes
+3/7/2026 14:28:29,21,Female,Student,WhatsApp,1-2 hours,Rarely,10-50,5-10,"Selfies, Travel",Evening,Sometimes,100-500,Education,Not sure,Yes,Videos,Yes,Sometimes,Yes
+3/7/2026 14:34:14,22,Male,Student,Instagram,1-2 hours,Never,Not applicable,Not applicable,Not Applicable,Afternoon,Sometimes,Less than 100,News,Not sure,No,Reels,No,Rarely,No
+3/7/2026 14:40:09,22,Male,Student,WhatsApp,More than 6 hours,Daily,50-100,More than 20,"Selfies, Educational, Reels/Short videos",Night,Very often,500-1000,Education,Yes,Yes,Videos,Yes,Often,Yes
+3/7/2026 14:42:53,24,Male,Working professional,WhatsApp,2-4 hours,Rarely,50-100,10-20,Reels/Short videos,Evening,Rarely,More than 1000,Entertainment,No,Yes,Stories,Yes,Sometimes,No
+3/7/2026 14:46:29,21,Male,Student,WhatsApp,2-4 hours,Rarely,50-100,5-10,Selfies,Night,Rarely,500-1000,Entertainment,Not sure,Yes,Reels,No,Often,Maybe
+3/7/2026 14:50:26,22,Female,Student,Instagram,1-2 hours,Rarely,More than 500,5-10,"Selfies, Travel",Night,Rarely,500-1000,Entertainment,Yes,Yes,Stories,No,Often,Yes
+3/7/2026 15:00:31,21,Female,Working professional,Instagram,2-4 hours,Rarely,50-100,10-20,Selfies,Evening,Very often,100-500,Entertainment,Not sure,Yes,Reels,No,Often,Maybe
+3/7/2026 15:45:17,22,Female,Student,Instagram,1-2 hours,Rarely,50-100,Not applicable,"Travel, Reels/Short videos",Afternoon,Sometimes,100-500,Entertainment,No,No,Reels,No,Sometimes,No
+3/7/2026 15:58:08,21,Female,Student,Instagram,1-2 hours,Rarely,10-50,More than 20,"Selfies, Travel, Reels/Short videos",Evening,Rarely,100-500,Entertainment,Not sure,Yes,Reels,Yes,Sometimes,No
+3/7/2026 16:31:20,20,Female,Student,Instagram,2-4 hours,Rarely,50-100,0-5,Not Applicable,Evening,Rarely,100-500,Entertainment,Not sure,Yes,Reels,Yes,Sometimes,Yes
+3/7/2026 16:45:32,23,Male,Student,Twitter,1-2 hours,Rarely,10-50,0-5,Travel,Night,Sometimes,100-500,Entertainment,Not sure,No,Photos,No,Often,Yes
+3/7/2026 17:01:44,21,Female,Working professional,Instagram,Less than 1 hour,Rarely,50-100,5-10,"Travel, Reels/Short videos",Afternoon,Sometimes,100-500,Communication,No,Yes,Reels,No,Sometimes,Yes
+3/7/2026 17:07:07,21,Female,Student,YouTube,2-4 hours,Never,Not applicable,Not applicable,Not Applicable,Evening,Rarely,Less than 100,Education,Yes,Yes,Videos,Yes,Sometimes,Yes
+3/7/2026 17:07:45,22,Male,Student,Instagram,2-4 hours,Daily,50-100,0-5,"Selfies, Travel, Educational, Memes, Reels/Short videos",Evening,Very often,500-1000,Entertainment,Yes,Yes,Reels,No,Sometimes,Maybe
+3/7/2026 19:00:09,25,Male,Student,WhatsApp,2-4 hours,Rarely,10-50,5-10,"Selfies, Travel",Night,Sometimes,100-500,News,Not sure,Yes,Photos,Yes,Often,Yes
+3/7/2026 19:14:25,21,Female,Student,Instagram,1-2 hours,Rarely,10-50,5-10,Travel,Evening,Very often,100-500,Entertainment,Yes,Yes,Videos,Yes,Often,Yes
+3/7/2026 19:27:33,22,Female,Student,WhatsApp,1-2 hours,Rarely,More than 500,5-10,Selfies,Evening,Rarely,100-500,Entertainment,No,No,Reels,Yes,Sometimes,Maybe
+3/7/2026 19:35:00,21,Female,Working professional,Instagram,1-2 hours,Rarely,50-100,5-10,Not Applicable,Evening,Sometimes,100-500,Entertainment,Yes,Yes,Reels,Yes,Sometimes,Maybe
+3/7/2026 19:57:46,23,Female,Student,Instagram,1-2 hours,Never,Not applicable,Not applicable,Not Applicable,Afternoon,Very often,100-500,News,Not sure,Yes,Reels,Yes,Often,Yes
+3/7/2026 20:20:11,21,Male,Student,Instagram,2-4 hours,Rarely,Not applicable,Not applicable,Travel,Evening,Sometimes,100-500,Entertainment,Yes,Yes,Reels,No,Often,Yes
+3/7/2026 21:20:54,22,Male,Student,Instagram,2-4 hours,Few times a week,50-100,5-10,Reels/Short videos,Evening,Very often,500-1000,Entertainment,No,Yes,Reels,Yes,Often,Yes
+3/7/2026 21:52:16,40,Female,others,Instagram,2-4 hours,Rarely,0-10,5-10,Selfies,Afternoon,Rarely,Less than 100,Entertainment,Not sure,Yes,Reels,No,Rarely,No
+3/7/2026 22:00:35,22,Female,Working professional,WhatsApp,1-2 hours,Rarely,10-50,Not applicable,Selfies,Night,Never,100-500,Communication,Not sure,Yes,Reels,No,Sometimes,Yes
+3/7/2026 22:03:04,21,Male,Student,Instagram,1-2 hours,Rarely,Not applicable,Not applicable,Not Applicable,Evening,Sometimes,100-500,Education,Yes,Yes,Reels,Yes,Sometimes,Maybe
+3/8/2026 1:17:30,21,Male,Student,WhatsApp,Less than 1 hour,Rarely,More than 500,0-5,"Travel, Educational, Memes",Afternoon,Never,100-500,Business,Not sure,Yes,Videos,Yes,Sometimes,No
+3/8/2026 7:20:22,22,Female,Student,YouTube,1-2 hours,Daily,10-50,0-5,Travel,Evening,Sometimes,100-500,Entertainment,Yes,Yes,Reels,Yes,Sometimes,Yes
+3/8/2026 9:31:19,19,Female,Student,Instagram,2-4 hours,Never,Not applicable,Not applicable,Not Applicable,Night,Very often,Less than 100,Entertainment,Not sure,Yes,Reels,Yes,Often,No
+3/8/2026 12:22:23,21,Female,Student,Instagram,4-6 hours,Rarely,50-100,0-5,"Selfies, Educational",Night,Sometimes,100-500,Entertainment,Yes,Yes,Reels,Yes,Often,Yes
+3/8/2026 13:44:51,21,Female,Student,YouTube,2-4 hours,Rarely,Not applicable,Not applicable,Not Applicable,Night,Sometimes,100-500,Entertainment,Yes,Yes,Reels,Yes,Sometimes,Yes
